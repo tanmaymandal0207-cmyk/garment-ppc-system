@@ -194,6 +194,7 @@ Release notes are in [CHANGELOG.md](CHANGELOG.md) (current release: v1.0, 8 Oct 
 
 ## Related projects
 
+- [Sewing Floor Dashboard](https://github.com/tanmaymandal0207-cmyk/sewing-floor-dashboard): Power BI view of sewing progress vs plan, by garment and line
 - [Logistics Expense Tracker](https://github.com/tanmaymandal0207-cmyk/logistics-expense-tracker): FTL freight expense tracker with load-level SUMIFS reconciliation
 - [Inventory Reconciliation](https://github.com/tanmaymandal0207-cmyk/inventory-reconciliation): 11 years of challans and stock ledgers reconciled with an audit register
 - [Commercial Intelligence Dashboard](https://github.com/tanmaymandal0207-cmyk/Commercial-Intelligence-Dashboard): Power BI revenue, pricing and lifecycle analysis
